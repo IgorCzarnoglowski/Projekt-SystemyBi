@@ -55,9 +55,6 @@ def random_forest(X_train, y_train, X_test):
     best_clf = rand_search.best_estimator_
     predictions = best_clf.predict(X_test)
 
-    print("Najlepsze parametry:", rand_search.best_params_)
-    print(f"Najlepszy wynik F1 (CV): {rand_search.best_score_:.4f}")
-
     return best_clf, predictions
 
 

@@ -30,8 +30,7 @@ def engineer_seismic_features(df: pd.DataFrame):
 
     # 3. Proporcja silniejszych wstrząsów (>= 10^3 J) do wszystkich wstrząsów
     high_energy_bumps = (
-            df_feat['nbumps3'] + df_feat['nbumps4'] + df_feat['nbumps5'] +
-            df_feat['nbumps6'] + df_feat['nbumps7'] + df_feat['nbumps89']
+            df_feat['nbumps3'] + df_feat['nbumps4'] + df_feat['nbumps5']
     )
     df_feat['high_energy_bump_ratio'] = np.where(
         df_feat['nbumps'] > 0,
